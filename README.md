@@ -1,4 +1,4 @@
-# 🏎️ Git al Estilo F1 — Manual Esencial de Control de Versiones
+# 🏎️ Git al Estilo F1
 
 ![Portada del Manual](image/banner.png)
 
@@ -21,9 +21,9 @@
 ## 1. 🚦 Introducción: Tu Pista de Carrera
 
 ### 1.1 ¿Por qué este manual?
-Este manual es tu **guía completa** para usar Git como un profesional. Va desde los **fundamentos** hasta las **tácticas avanzadas** para que tú y tu equipo trabajen con **estabilidad, trazabilidad y eficiencia**. Queremos que tu historial de versiones sea tan **limpio y confiable** como el historial de un auto de carreras.
+Este manual es una **guía completa** para usar Git como un profesional. Cubre **fundamentos** y **tácticas avanzadas** para tener **estabilidad, trazabilidad y eficiencia** para que tu historial de versiones sea **limpio y confiable**.
 
-### 1.2 ¿Qué cubrimos?
+### 1.2 ¿Qué cubre?
 * Trabajar con repositorios **locales y remotos**.
 * Crear, seguir y gestionar **ramas (branches)**.
 * Dominar `commits`, `staging`, `merges`, `rebases` y **resolver conflictos**.
@@ -32,9 +32,7 @@ Este manual es tu **guía completa** para usar Git como un profesional. Va desde
 > ⚠️ **Limitación:** Este manual se centra en el **flujo de trabajo** del desarrollador. No cubre temas de infraestructura como configuración avanzada de servidores Git, pipelines CI/CD o *hooks* complejos.
 
 ### 1.3 ¿Para quién es?
-* **Desarrolladores** con experiencia básica en Git que buscan estandarizar y mejorar.
-* **Equipos** que quieren un *workflow* **común y eficiente**.
-* Cualquiera que desee entender la **arquitectura interna** de Git para tomar **decisiones técnicas sólidas**.
+* Cualquiera que desee entender la **arquitectura interna** de Git para tomar **decisiones técnicas**.
 
 ### 1.4 Convenciones Rápidas
 | Elemento | Significado |
